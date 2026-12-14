@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- folha -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28 h22 l12,12 v36 a4,4 0 0 1 -4,4 h-30 a4,4 0 0 1 -4,-4 v-44 a4,4 0 0 1 4,-4 z" />
+    <!-- dobra -->
+    <path
+        android:fillColor="#D9DBFF"
+        android:pathData="M60,28 v8 a4,4 0 0 0 4,4 h8 z" />
+    <!-- linhas de texto -->
+    <path
+        android:pathData="M41,47 h20 M41,54 h26 M41,68 h16"
+        android:strokeColor="#6C63FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <!-- feixe do scanner -->
+    <path
+        android:pathData="M29,61 h50"
+        android:strokeColor="#19C3A6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+</vector>
